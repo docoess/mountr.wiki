@@ -18,7 +18,7 @@
 
 # Bonus Features
 
-## 5. Battle.net integration
+## 5. Battle.net Integration
 
 * Authenticated users should be able to auto-populate their collection with optional Battle.net integration via OAuth
 
