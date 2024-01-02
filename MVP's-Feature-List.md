@@ -24,4 +24,4 @@
 
 ## 6. Filter/Search by Mount
 
-* Users should be able to search all posts for specific mounts (by name or id) to view only related posts
+* Users should be able to search all posts for specific mounts by name to view only related posts
