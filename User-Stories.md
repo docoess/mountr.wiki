@@ -48,4 +48,44 @@
 
         * So that I can remove any posts I deem no-longer needed or helpful.
 
-# 
+# Comments
+
+## Creating Comments
+
+  * As a logged in user, I want to be able to leave a comment on a post.
+
+    * When I'm on the `/feed/:id` page for a post I want to comment on:
+
+      * I can click on the "Leave A Comment" button
+  
+        * So that I can leave a comment or reply on any post
+
+## Viewing Comments
+
+  * As a logged in or logged out user, I want to be able to see the comments left on any post.
+
+    * When I'm on the `/feed/:id` page for a post I want to view the comments for:
+
+      * I can see the ten most recent comments on the post
+
+        * So that I can see what others are saying, and leave my own input.
+
+## Updating Comments
+
+  * As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the comment.
+
+    * When on the `/feed/:id` page for a post I want to edit my comment on:
+
+      * I can click "Edit" next to a comment I own to make permanent changes to it.
+
+        * So that I can fix any errors or update info in my comments.
+
+## Deleting Comments
+
+  * As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment.
+
+    * When on the `/feed/:id` page for a post I want to delete a comment on:
+
+      * I can click "Delete" to permanently delete a specific comment
+
+        * So that I can remove any comments I deem no-longer needed or helpful.
