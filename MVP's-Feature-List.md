@@ -8,13 +8,13 @@
 
 * Authenticated users should be able to create, view, edit, and delete comments on posts
 
-## 3. Collection
-
-* Authenticated users should be able to manually add and remove entries from their personal collection
-
-## 4. Most Wanted List
+## 3. Most Wanted List
 
 * Authenticated users should be able to add and remove entries from a "most wanted" list of desired additions to their collection
+
+## 4. Messaging
+
+* Authenticated users should be able to send direct messages to other users. (WEBSOCKETS)
 
 # Bonus Features
 
